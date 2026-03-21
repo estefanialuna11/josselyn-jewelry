@@ -1,13 +1,16 @@
+/* --- CONFIGURACIÓN GENERAL --- */
 body {
   margin: 0;
   font-family: 'Montserrat', sans-serif;
   background-color: #fafafa;
+  color: #333;
 }
 
 h1, h2, h3, .logo {
   font-family: 'Playfair Display', serif;
 }
 
+/* --- HERO (SECCIÓN PRINCIPAL) --- */
 .hero {
   height: 85vh;
   display: flex;
@@ -32,12 +35,13 @@ h1, h2, h3, .logo {
   font-size: 4.5rem;
   margin-bottom: 20px;
   line-height: 1.1;
-  color: #d873b8;
+  color: #e0ac91; /* El Rose Gold que elegimos */
   text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
 }
 
+/* --- BOTÓN BRILLANTE --- */
 .btn-primary {
-  background-color: #deab2b;
+  background-color: #deab2b; /* Dorado para el botón */
   color: white;
   border: none;
   padding: 15px 40px;
@@ -64,9 +68,7 @@ h1, h2, h3, .logo {
   transition: all 0.5s;
 }
 
-.btn-primary:hover::before {
-  left: 150%;
-}
+.btn-primary:hover::before { left: 150%; }
 
 .btn-primary:hover {
   background-color: #986f09;
@@ -74,16 +76,50 @@ h1, h2, h3, .logo {
   box-shadow: 0 6px 20px rgba(184, 134, 11, 0.4);
 }
 
-.logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.8rem;
-  font-weight: 700;
-  color: #1a1a1a;
-  letter-spacing: -1px;
-  text-transform: none;
-  cursor: pointer;
+/* --- DISEÑO DE SECCIONES (CONTENEDORES) --- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  text-align: center;
 }
 
-.logo span {
-  color: #b8860b;
+h2 {
+  font-size: 3rem;
+  color: #1a1a1a;
+  margin-bottom: 20px;
 }
+
+/* --- CATÁLOGO Y PRODUCTOS --- */
+.category-title {
+  font-family: 'Montserrat', sans-serif;
+  color: #e0ac91; /* Rose Gold */
+  font-size: 1.8rem;
+  margin-top: 50px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-left: 4px solid #e0ac91;
+  padding-left: 15px;
+  display: inline-block; /* Para que la línea no cruce toda la pantalla */
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.product-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(224
